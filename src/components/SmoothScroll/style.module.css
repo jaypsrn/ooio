@@ -1,0 +1,31 @@
+.main {
+  position: relative;
+  display: flow-root;
+  overflow: clip;
+  background: black;
+  color: white;
+  font-family: 'Nav Menu Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: normal;
+  line-height: normal;
+}
+
+.main p {
+  max-width: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: normal;
+  line-height: normal;
+}
+
+.main h1,
+.main h2 {
+  color: inherit;
+  font-family: inherit;
+  font-weight: 700;
+  letter-spacing: normal;
+  line-height: normal;
+}
+
+.main h1 { margin-block: 0.67em; }

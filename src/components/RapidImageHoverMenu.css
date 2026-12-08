@@ -1,0 +1,190 @@
+.rapid-image-hover-menu.services__grid {
+  position: relative;
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  gap: 0;
+}
+
+.rapid-image-hover-menu__item.services__item {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(190px, 220px);
+  align-items: center;
+  gap: 12px;
+  min-height: 0;
+  padding: var(--space-xs) 0 var(--space-xs) var(--space-lg);
+  border: 0;
+  overflow: visible;
+}
+
+.rapid-image-hover-menu__item.services__item .rapid-image-hover-menu__title {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  margin: 0;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: clamp(2.375rem, min(4.2vw, 6.7dvh), 3.75rem);
+  font-weight: 400;
+  letter-spacing: -0.055em;
+  line-height: 1;
+  text-transform: uppercase;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.rapid-image-hover-menu__title-inner {
+  display: block;
+  color: var(--color-ink);
+}
+
+.rapid-image-hover-menu__item.services__item:hover .rapid-image-hover-menu__title,
+.rapid-image-hover-menu__item:hover .rapid-image-hover-menu__title-inner {
+  color: var(--color-ink);
+}
+
+.rapid-image-hover-menu__counter {
+  position: absolute;
+  top: 20%;
+  left: 0;
+  display: flex;
+  height: 60%;
+  align-items: center;
+  padding-left: 12px;
+  border-left: 3px solid currentColor;
+  color: var(--color-ink);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1;
+  opacity: 0;
+  transform: translateX(-1rem);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.rapid-image-hover-menu__item:hover .rapid-image-hover-menu__counter {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.rapid-image-hover-menu__item.services__item .rapid-image-hover-menu__details {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  color: var(--color-gray);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  line-height: 1.25;
+  list-style: none;
+}
+
+.rapid-image-hover-menu__item.services__item .rapid-image-hover-menu__details li {
+  padding: 0;
+  line-height: 1.25;
+}
+
+.rapid-image-hover-menu__details li::before {
+  content: none;
+}
+
+.rapid-image-hover-menu__reveal {
+  display: none;
+  position: fixed;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  width: 300px;
+  height: 420px;
+  opacity: 0;
+  pointer-events: none;
+  will-change: transform, filter;
+}
+
+.rapid-image-hover-menu__inner,
+.rapid-image-hover-menu__image {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.rapid-image-hover-menu__inner {
+  overflow: hidden;
+}
+
+.rapid-image-hover-menu__image {
+  display: block;
+  object-fit: cover;
+}
+
+.rapid-image-hover-menu__cursor {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  top: 0;
+  left: 0;
+  width: 80px;
+  height: 80px;
+  color: var(--color-ink);
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: 1px;
+  opacity: 0;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+@media (hover: hover) {
+  .rapid-image-hover-menu__reveal,
+  .rapid-image-hover-menu__cursor {
+    display: block;
+  }
+}
+
+@media (max-width: 900px) {
+  .rapid-image-hover-menu__item.services__item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2px;
+    padding: 5px 0;
+  }
+
+  .rapid-image-hover-menu__item.services__item .rapid-image-hover-menu__title {
+    font-size: clamp(1.75rem, 5.2vw, 2.5rem);
+  }
+
+  .rapid-image-hover-menu__item.services__item .rapid-image-hover-menu__details {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 12px;
+    row-gap: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .rapid-image-hover-menu__item.services__item .rapid-image-hover-menu__title {
+    font-size: clamp(1.5rem, 7.4vw, 2.5rem);
+    letter-spacing: -0.035em;
+  }
+
+  .rapid-image-hover-menu__reveal {
+    display: none;
+  }
+
+  .rapid-image-hover-menu__counter {
+    display: none;
+  }
+
+  .rapid-image-hover-menu__cursor {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rapid-image-hover-menu__counter {
+    transition-duration: 0.01ms;
+  }
+}

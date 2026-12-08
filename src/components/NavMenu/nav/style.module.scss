@@ -1,0 +1,33 @@
+.nav{
+   overflow: hidden;
+
+   .wrapper{
+        display: flex;
+        gap: 50px;
+        margin-bottom: 40px;
+    }
+
+    .container{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+}
+
+@media only screen and (min-width: 1000px) {
+    .nav{
+        .wrapper{
+            margin-bottom: 0px;
+            justify-content: space-between;
+        }
+    }
+}
+
+// Keep the original fixed bar reachable on short screens.
+@media (max-height: 530px) {
+    .nav .wrapper {
+        max-height: calc(100dvh - 60px);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+}

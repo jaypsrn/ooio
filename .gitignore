@@ -1,0 +1,44 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+src/generatedGallery.js
+public/generated-gallery/
+public/generated-gallery-previews/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local browser output, working documents, and imported reference projects
+/.playwright-mcp/
+/artifacts/
+/*.docx
+/*.pdf
+/codex_intro_references/
+/ecc/
+/RapidImageHoverMenu/
+/mouse-hover-project-gallery/
+/nav-menu/
+/smooth-scroll/
+
+# Local secrets
+.env
+.env.*
+!.env.example
